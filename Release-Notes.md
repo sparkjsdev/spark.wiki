@@ -1,8 +1,8 @@
-Spark builds are served via Github pages from the [releases repo](https://github.com/sparkjsdev/releases/spark)
+Spark builds are served via Github pages from the [releases repo](https://github.com/sparkjsdev/releases/tree/main/spark)
 
 ## Release a new version
 
-1. Create directory following [semantic versioning convention](https://github.com/sparkjsdev/releases): `MAJOR.MINOR.PATCH` e.g `0.1.10`
+1. Create directory following [semantic versioning convention](https://semver.org/): `MAJOR.MINOR.PATCH` e.g `0.1.10`
 
 2. Run `npm run build`
 
