@@ -10,4 +10,4 @@ Spark builds are served via Github pages from the [releases repo](https://github
 
 4. Push into `main` to publish.
 
-**Note: ** For `experimental` or `preview` releases follow steps above but push into the corresponding [experimental and preview directories](https://github.com/sparkjsdev/releases/tree/main/spark)
+**Note:** For `experimental` or `preview` releases follow steps above but push into the corresponding [experimental and preview directories](https://github.com/sparkjsdev/releases/tree/main/spark)
