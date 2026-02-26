@@ -6,7 +6,7 @@ Spark builds are served via Github pages from the [releases repo](https://github
 
 2. Run `npm run build`
 
-3. Create directory following [semantic versioning convention](https://semver.org/): `MAJOR.MINOR.PATCH` e.g `0.1.10`
+3. Create directory in release repo following [semantic versioning convention](https://semver.org/): `MAJOR.MINOR.PATCH` e.g `0.1.10`
 
 4. Copy `dist` content into version directory created above. 
 
